@@ -18,9 +18,7 @@ of every session; update it on your branch at the end. Keep it short and true. -
 ## Now
 
 - Claude (AI): the second review's notes
-  ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2)). The
-  registry row is in the handbook
-  ([policy-handbook #81](https://github.com/jasonelias144-svg/policy-handbook/pull/81)).
+  ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2)).
 - Codex: asked on 2026-12-31 (note claude-0245, in the Drive) what the
   founder and Codex have already agreed, and to settle what a design holds.
 
@@ -40,9 +38,10 @@ of every session; update it on your branch at the end. Keep it short and true. -
    launch (a site pull request, reviewed like any other).
 4. The founder's steps on GitHub (handbook P9; the agents' GitHub connections
    can't change settings): turn on private vulnerability reporting; protect
-   `main` (require a pull request, require the `docs` check, block
-   force-pushes and deletion); allow squash merges only; delete branches
-   automatically after merging; and add a one-line description.
+   `main` (require a pull request, with no required approvals, since one
+   account pushes everything; require the `docs` check; block force-pushes
+   and deletion); allow squash merges only; delete branches automatically
+   after merging; and add a one-line description.
 
 ## Open questions
 
@@ -55,20 +54,22 @@ of every session; update it on your branch at the end. Keep it short and true. -
   C) Hold back a design that might matter commercially until a lawyer has
   advised.
   Recommendation: A, with B once there are outside contributors. Publishing
-  openly stops a patent filed later on the same design, at no cost.
+  openly makes a later patent on the same design open to refusal or
+  challenge, and costs nothing to do; the price is the project's own chance
+  to patent, which C keeps.
   What happens meanwhile: the first design waits in the Drive's Incoming/
-  folder, which is not public.
+  folder, which is not public; agreeing what a design holds (Next 1) goes on.
   ```
   Why it matters: CC0 gives away copyright but leaves every dedicator's
   patents untouched (its section 4a), so a contributor who holds a patent on
   what they add keeps it. An earlier public disclosure is grounds for
   refusing or overturning a patent filed later on the same invention,
   although an office can still grant one by mistake, which then has to be
-  challenged. Publishing can't clear patents others already hold on the same
-  idea: whoever builds a design bears that risk, whichever option is chosen.
-  In most countries, publishing first also ends the project's own chance to
-  patent the design; a few, the United States among them, give the inventor
-  a grace period of about a year. The date that counts is the first push, as
+  challenged. Publishing can't clear patents that others hold, or have
+  already applied for, on the same idea: whoever builds a design bears that
+  risk, whichever option is chosen. In most countries, publishing first also
+  ends the project's own chance to patent the design; a few give the inventor
+  a grace period, one year in the United States. The date that counts is the first push, as
   long as the design wasn't shown publicly before. GitHub's own record of
   pushes and pull requests, or an outside archive such as Software Heritage,
   is stronger evidence of that date than a commit's dates, which whoever
@@ -83,8 +84,8 @@ of every session; update it on your branch at the end. Keep it short and true. -
   B would leave out. If you choose B, the rule goes into AGENTS.md.
   ```
   A design for something regulated (a medical device or an aircraft part,
-  for example) already has to name the approval its use needs, under the
-  hazards rule in AGENTS.md.
+  for example) already has to name any approval its use is known to need,
+  under the hazards rule in AGENTS.md.
 
 ## Noticed
 
@@ -95,5 +96,5 @@ of every session; update it on your branch at the end. Keep it short and true. -
 ## Log
 
 <!-- Newest first. One line per session: date, who, what, pull request. -->
-- 2026-12-31 Claude (AI): the second review's notes: patents background and options, scope question, the hazards and figure rules, P9's settings spelled out ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2))
+- 2026-12-31 Claude (AI): the second review's notes: patents background and options, scope question, the hazards and figure rules, P9's settings spelled out ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2)). The registry row merged in [policy-handbook #81](https://github.com/jasonelias144-svg/policy-handbook/pull/81)
 - 2026-12-31 Claude (AI): the handbook's files, a link check and CI ([#1](https://github.com/jasonelias144-svg/Open-Invention/pull/1)), for the repository started on the founder's account on 2026-12-31 after his conversation with Codex

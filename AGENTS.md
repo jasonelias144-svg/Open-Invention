@@ -48,9 +48,8 @@ every pull request before it merges (P4). Intent questions go to the founder (P5
   a cost says which of the four kinds in the handbook's
   [evidence standard](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/evidence.md)
   it is: measured (and how), set by the design (a chosen value, such as a
-  dimension, which says what was chosen, not how the thing performs),
-  predicted (computed or estimated, and never presented as measured), or not
-  checked.
+  dimension; it says what was chosen, not how the thing performs), predicted
+  (computed or estimated, and never presented as measured), or not checked.
 - **Prior art first** (handbook P2). Each design names the existing designs it
   builds on or differs from, and what is new.
 - **Outside material keeps its licence.** A drawing, model or text that is not
