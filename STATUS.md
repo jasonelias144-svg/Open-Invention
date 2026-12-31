@@ -17,7 +17,7 @@ of every session; update it on your branch at the end. Keep it short and true. -
 
 ## Now
 
-- Claude (AI): the first review's notes
+- Claude (AI): the second review's notes
   ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2)). The
   registry row is in the handbook
   ([policy-handbook #81](https://github.com/jasonelias144-svg/policy-handbook/pull/81)).
@@ -95,5 +95,5 @@ of every session; update it on your branch at the end. Keep it short and true. -
 ## Log
 
 <!-- Newest first. One line per session: date, who, what, pull request. -->
-- 2026-12-31 Claude (AI): the first review's notes: patents background and options, scope question, the hazards and figure rules, P9's settings spelled out ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2))
+- 2026-12-31 Claude (AI): the second review's notes: patents background and options, scope question, the hazards and figure rules, P9's settings spelled out ([#2](https://github.com/jasonelias144-svg/Open-Invention/pull/2))
 - 2026-12-31 Claude (AI): the handbook's files, a link check and CI ([#1](https://github.com/jasonelias144-svg/Open-Invention/pull/1)), for the repository started on the founder's account on 2026-12-31 after his conversation with Codex
