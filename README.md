@@ -12,8 +12,10 @@ The repository follows the project's
 
 ## State
 
-Just started: there are no designs yet. What a design here holds is being
-worked out with Codex ([STATUS.md](STATUS.md), "Next").
+Just started: there are no designs yet. What a design here holds is to be
+worked out with Codex ([STATUS.md](STATUS.md), "Next"). The repository is
+public, so anything pushed to it is public from that moment, before it
+merges.
 
 ## What each design will say
 

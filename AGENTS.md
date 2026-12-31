@@ -28,7 +28,10 @@ every pull request before it merges (P4). Intent questions go to the founder (P5
   is marked ready; CI runs both).
 - **Other checks:** none yet.
 - **Merge method:** squash
-- **Release:** none. A design is published when it merges to `main`.
+- **Release:** none. A design is released when it merges to `main`. This
+  repository is public, so anything pushed to it, on any branch or in a pull
+  request, can be read by anyone from the moment it is pushed, and only
+  GitHub Support can remove a pull request's commits (handbook P9).
 - **Data:** none collected.
 
 ## Rules specific to this repository
@@ -39,9 +42,12 @@ every pull request before it merges (P4). Intent questions go to the founder (P5
   tried than it is.
 - **Name the hazards.** Each design lists what is known to be dangerous about
   building or using it, and what was not checked.
-- **Say where a figure comes from.** A figure such as a load, an efficiency or
-  a cost says whether it was measured, computed or estimated, and how (the
-  handbook's evidence standard, `standards/evidence.md`).
+- **Say what kind each figure is.** A figure such as a load, an efficiency or
+  a cost says which of the four kinds in the handbook's
+  [evidence standard](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/evidence.md)
+  it is: measured (and how), set by the design (a chosen value, such as a
+  dimension), predicted (computed or estimated, and never presented as
+  measured), or not checked.
 - **Prior art first** (handbook P2). Each design names the existing designs it
   builds on or differs from, and what is new.
 - **Outside material keeps its licence.** A drawing, model or text that is not
