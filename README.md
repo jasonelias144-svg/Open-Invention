@@ -1,8 +1,8 @@
 # Open Invention
 
-Engineering designs for inventions, free and open for anyone to build. The
-founder started this repository on 2026-12-31, after a conversation with
-Codex. In his words, the aim is to provide "free open source engineering
+Engineering designs for inventions, free and open for anyone to build. This
+repository was started on the founder's account on 2026-12-31, after his
+conversation with Codex. In his words, the aim is to provide "free open source engineering
 designs for inventions, even if we cannot manufacture. The designs would be
 for anyone that wants to implement."
 
