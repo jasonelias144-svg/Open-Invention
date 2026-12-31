@@ -1,10 +1,10 @@
 # Open Invention
 
-Engineering designs for inventions, free and open for anyone to build. The
-founder started this repository on 2026-12-31, after a conversation with
-Codex. In his words, the aim is to provide "free open source engineering
-designs for inventions, even if we cannot manufacture. The designs would be
-for anyone that wants to implement."
+Engineering designs for inventions, free and open for anyone to build. This
+repository was started on the founder's account on 2026-12-31, after his
+conversation with Codex. In his words, the aim is to provide "free open
+source engineering designs for inventions, even if we cannot manufacture.
+The designs would be for anyone that wants to implement."
 
 So the project publishes the design, and whoever wants to can make the thing.
 The repository follows the project's
@@ -24,8 +24,8 @@ Whatever its final layout, every design says plainly:
 - **How far it has been taken:** only described, drawn, simulated, built or
   tested, and which checks were actually run. A design that has never been
   built says so.
-- **What is known to be dangerous** about building or using it, and what was
-  not checked.
+- **What is known to be dangerous** about building or using it, any approval
+  its use is known to need, and what was not checked.
 - **What it builds on:** existing designs and other prior art, and what is new.
 
 ## Licence
